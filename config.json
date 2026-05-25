@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configselete",
+        "uuid": 297880,
+        "checksum": "n70v6"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
